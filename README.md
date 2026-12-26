@@ -18,5 +18,3 @@ If Windows SmartScreen appears, click **More info > Run anyway**.
 
 
 ❤ [Support the developer on Tipzy](https://tipzy.id/rzkyzcx)
-
-[![Made with Slint](https://raw.githubusercontent.com/slint-ui/slint/master/logo/MadeWithSlint-logo-whitebg.png)](https://slint.dev)
