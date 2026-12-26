@@ -15,3 +15,8 @@ If Windows SmartScreen appears, click **More info > Run anyway**.
 [Release notes and full guide](https://github.com/rzkyzcx/kitsu-launcher-releases/releases/latest)
 
 *Independent community tool. Not affiliated with Cfx.re, Rockstar Games or Take-Two Interactive.*
+
+
+❤ [Support the developer on Tipzy](https://tipzy.id/rzkyzcx)
+
+[![Made with Slint](https://raw.githubusercontent.com/slint-ui/slint/master/logo/MadeWithSlint-logo-whitebg.png)](https://slint.dev)
